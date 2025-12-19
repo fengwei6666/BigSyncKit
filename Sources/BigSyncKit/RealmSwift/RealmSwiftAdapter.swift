@@ -1117,6 +1117,7 @@ public class RealmSwiftAdapter: NSObject, ModelAdapter {
                         savePendingRelationshipAsync(name: property.name, syncedEntityID: syncedEntityIdentifier, targetIdentifier: objectIdentifier)
                     }
                 }
+                recordValue = []
             default:
                 break
             }
@@ -1175,6 +1176,7 @@ public class RealmSwiftAdapter: NSObject, ModelAdapter {
                         savePendingRelationshipAsync(name: property.name, syncedEntityID: syncedEntityIdentifier, targetIdentifier: objectIdentifier)
                     }
                 }
+                recordValue = []
             default:
                 break
             }
